@@ -94,6 +94,18 @@ $atalho2 = $ws.CreateShortcut((Join-Path $desktop 'APKs do Emulador.lnk'))
 $atalho2.TargetPath = $apks
 $atalho2.Save()
 
+# Perfis de tela: simular outros celulares (so tamanho/densidade, continua leve)
+$trocarOrigem = Join-Path $PSScriptRoot 'trocar-tela.ps1'
+$trocar = Join-Path $Raiz 'trocar-tela.ps1'
+if (Test-Path $trocarOrigem) {
+    Copy-Item $trocarOrigem $trocar -Force
+    $atalho3 = $ws.CreateShortcut((Join-Path $desktop 'Trocar Tela do Emulador.lnk'))
+    $atalho3.TargetPath = 'powershell.exe'
+    $atalho3.Arguments = "-NoProfile -ExecutionPolicy Bypass -File `"$trocar`""
+    $atalho3.WorkingDirectory = $Raiz
+    $atalho3.Save()
+}
+
 Write-Host ""
 Write-Host "PRONTO!" -ForegroundColor Green
 Write-Host "Abre pelo atalho 'Emulador Leve' na area de trabalho."
