@@ -45,6 +45,27 @@ Ou baixe deste repositório o `instalar-emulador.ps1` e o `LEIA-ME.txt`. Depois:
 2. Espere baixar e instalar (pode demorar, é normal)
 3. Abra pelo atalho **Emulador Leve** na área de trabalho e espere o Android ligar (a primeira vez demora mais)
 
+## Simular a tela de outros celulares
+
+Com o emulador ligado, abra o atalho **Trocar Tela do Emulador** na área de trabalho e escolha o número. Só muda o tamanho e a densidade da tela — continua leve, com os mesmos 2 GB de RAM. Serve para testar se o app quebra em tela menor antes de publicar.
+
+| Perfil | Tela | Densidade |
+|---|---|---|
+| Pequeno (celular simples, 360×640) | 720×1280 | 320 |
+| Médio (celular comum) | 1080×1920 | 420 |
+| POCO X7 Pro | 1220×2712 | 480 |
+| Grande (topo de linha Android) | 1440×3120 | 560 |
+| Tablet Android | 1600×2560 | 320 |
+| iPhone SE | 750×1334 | 326 |
+| iPhone 14/15 | 1179×2556 | 460 |
+| iPhone Pro Max | 1290×2796 | 460 |
+| iPad | 1640×2360 | 264 |
+| Padrão | volta ao normal | — |
+
+Nos perfis iPhone/iPad é **só o tamanho da tela** para testar o visual do layout — o sistema continua sendo Android, não vira iOS. Para voltar ao normal, escolha o perfil **Padrão**.
+
+Também dá pelo terminal: `powershell -File trocar-tela.ps1 -Perfil pequeno` (perfis: `pequeno`, `medio`, `poco`, `grande`, `tablet`, `iphone-se`, `iphone`, `iphone-max`, `ipad`, `padrao`).
+
 ## Como instalar um aplicativo (.apk)
 
 - Com o emulador ligado, **arraste o arquivo `.apk` para dentro da janela dele** — instala sozinho
