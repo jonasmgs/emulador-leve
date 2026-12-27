@@ -1,0 +1,46 @@
+EMULADOR LEVE - Android no PC
+==============================
+
+O que e: um celular Android (Android 11) que roda numa janela do Windows,
+leve, sem Play Store e sem propaganda. Serve para testar aplicativos (.apk).
+
+ANTES DE INSTALAR
+-----------------
+- Windows 10 ou 11, 64 bits.
+- Cerca de 8 GB livres no disco C: (o instalador baixa uns 2 GB do Google
+  e o emulador instalado ocupa uns 5 GB).
+- Internet para baixar (so na instalacao).
+- Virtualizacao ligada: se o emulador nao abrir ou ficar muito lento,
+  entra na BIOS/UEFI do PC e liga "Virtualization Technology" (Intel VT-x)
+  ou "SVM Mode" (AMD). No Windows, liga tambem "Plataforma de maquina
+  virtual" em Ativar ou desativar recursos do Windows.
+
+COMO INSTALAR
+-------------
+1. Extrai este ZIP numa pasta qualquer.
+2. Clica com o botao direito em "instalar-emulador.ps1" e escolhe
+   "Executar com o PowerShell".
+   Se o Windows bloquear, abre o PowerShell na pasta e roda:
+   powershell -ExecutionPolicy Bypass -File .\instalar-emulador.ps1
+3. Espera baixar e instalar (pode demorar, e normal).
+4. No fim aparecem dois atalhos na area de trabalho:
+   "Emulador Leve" e "APKs do Emulador".
+
+COMO USAR
+---------
+- Abre pelo atalho "Emulador Leve" e espera o Android ligar (1a vez demora mais).
+- Para instalar um aplicativo: arrasta o arquivo .apk para dentro da
+  janela do emulador, com ele ja ligado. Ele instala sozinho.
+- A pasta "APKs do Emulador" e so para guardar os .apk organizados;
+  jogar o arquivo nela NAO instala sozinho - tem que arrastar pra janela.
+- Para mudar o idioma do Android: Configuracoes > Sistema > Idiomas,
+  igual num celular de verdade.
+
+ONDE FICA INSTALADO
+-------------------
+Na pasta "EmuladorLeve" dentro da sua pasta de usuario
+(ex.: C:\Users\SeuNome\EmuladorLeve). Para desinstalar, apaga essa pasta,
+os dois atalhos e a pasta .android\avd\Leve.avd.
+
+Tudo que o instalador baixa vem dos sites oficiais do Google e do
+Eclipse Adoptium (Java). Nada e pago.
