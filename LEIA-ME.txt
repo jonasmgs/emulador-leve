@@ -44,6 +44,16 @@ COMO USAR
   Nos perfis iPhone/iPad e so o tamanho da tela para testar o visual -
   o sistema continua Android. Para voltar ao normal: perfil Padrao.
 
+CONECTAR A SUA IA (MCP)
+-----------------------
+Na pasta "mcp" (instalada em EmuladorLeve\mcp) tem o servidor MCP do
+Emulador Leve: voce conecta a sua IA (Claude Code, Cursor etc.) e ela
+controla o emulador sozinha - abrir, instalar APK, tocar, screenshot,
+ler a tela, trocar tela e idioma. Fica no PC, do lado do emulador,
+so usa o adb local, sem rede e sem comando arbitrario.
+Precisa de Python 3 no PC. Configuracao pronta, passo a passo, no
+arquivo mcp\README.md.
+
 ONDE FICA INSTALADO
 -------------------
 Na pasta "EmuladorLeve" dentro da sua pasta de usuario
