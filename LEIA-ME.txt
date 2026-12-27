@@ -35,6 +35,14 @@ COMO USAR
   jogar o arquivo nela NAO instala sozinho - tem que arrastar pra janela.
 - Para mudar o idioma do Android: Configuracoes > Sistema > Idiomas,
   igual num celular de verdade.
+- Para simular a tela de outro celular: com o emulador ligado, abre o
+  atalho "Trocar Tela do Emulador" e escolhe o numero. So muda tamanho
+  e densidade da tela - continua leve (mesmos 2 GB de RAM).
+  Perfis: Pequeno 720x1280, Medio 1080x1920, POCO X7 Pro 1220x2712,
+  Grande 1440x3120, Tablet 1600x2560, iPhone SE 750x1334,
+  iPhone 14/15 1179x2556, iPhone Pro Max 1290x2796, iPad 1640x2360.
+  Nos perfis iPhone/iPad e so o tamanho da tela para testar o visual -
+  o sistema continua Android. Para voltar ao normal: perfil Padrao.
 
 ONDE FICA INSTALADO
 -------------------
