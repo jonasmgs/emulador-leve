@@ -106,8 +106,17 @@ if (Test-Path $trocarOrigem) {
     $atalho3.Save()
 }
 
+# MCP: conectar a sua IA (Claude Code, Cursor etc.) para ela controlar o emulador
+$mcpOrigem = Join-Path $PSScriptRoot 'mcp'
+$mcp = Join-Path $Raiz 'mcp'
+if (Test-Path $mcpOrigem) {
+    New-Item -ItemType Directory -Force -Path $mcp | Out-Null
+    Copy-Item (Join-Path $mcpOrigem '*') $mcp -Recurse -Force
+}
+
 Write-Host ""
 Write-Host "PRONTO!" -ForegroundColor Green
 Write-Host "Abre pelo atalho 'Emulador Leve' na area de trabalho."
 Write-Host "Para instalar um APK: abre o emulador, espera ligar, e arrasta o arquivo .apk para dentro da janela dele."
+Write-Host "Para conectar a sua IA (MCP): ve as instrucoes em $mcp\README.md (precisa de Python 3 no PC)."
 Read-Host "Aperta Enter para fechar"
