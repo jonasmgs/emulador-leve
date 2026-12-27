@@ -37,7 +37,7 @@ Na instalação ele baixa cerca de **2 GB**; instalado, ocupa uns **5 GB**.
 
 Baixe o pacote pronto no Drive: https://drive.google.com/drive/folders/1woRLEm7_QrKzD_6_7FR4E83n4ZSkG9k3
 
-Ou baixe deste repositório o `instalar-emulador.ps1` e o `LEIA-ME.txt`. Depois:
+Ou baixe deste repositório o `instalar-emulador.ps1`, o `trocar-tela.ps1`, a pasta `mcp` e o `LEIA-ME.txt` (tudo na mesma pasta). Depois:
 
 1. Clique com o botão direito em `instalar-emulador.ps1` → **Executar com o PowerShell**
    - Se o Windows bloquear, abra o PowerShell na pasta e rode:
@@ -79,3 +79,11 @@ Na pasta `EmuladorLeve` dentro da sua pasta de usuário (ex.: `C:\Users\SeuNome\
 ---
 
 Tudo que o instalador baixa vem dos sites oficiais do Google e do Eclipse Adoptium (Java). Nada é pago.
+
+## Conectar a sua IA (MCP)
+
+Na pasta `mcp` tem o servidor MCP do Emulador Leve: conecte a sua IA
+(Claude Code, Cursor, etc.) e ela controla o emulador sozinha — abrir,
+instalar APK, tocar, screenshot, ler a tela, trocar tela e idioma.
+Fica no PC, do lado do emulador, só usa o adb local, sem rede e sem
+comando arbitrário. Configuração pronta em [`mcp/README.md`](mcp/README.md).
